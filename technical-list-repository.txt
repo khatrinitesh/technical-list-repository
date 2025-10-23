@@ -1,0 +1,426 @@
+1	3D Card effect
+2	3D pin
+3	404 error
+4	Accordion
+5	ActiveClass
+6	add
+7	AddClass
+8	Alert Buttons
+9	Alerts
+10	Animate icons
+11	Animated buttons
+12	Animated Search
+13	Animation
+14	Arrows
+15	Aspect Ratio
+16	Aurora Background
+17	Autocomplete
+18	Avatar images
+19	Background Beams With Collision
+20	Background Boxes
+21	Background lines
+22	Banner
+23	Bento Grid
+24	Big header
+25	Black and white image
+26	Block buttons
+27	Blog Layout
+28	Blur background image
+29	Body Text
+30	Border around image
+31	Border frame
+32	Bottom border nav links
+33	Bottom navigation
+34	Breadcrumbs
+35	Browser window
+36	Bullet color
+37	Bullet list
+38	Button group
+39	Button on image
+40	Calc
+41	Calculator
+42	Calendar
+43	Callout
+44	Canvas Reveal Effect
+45	Car running
+46	Card Hover Effect
+47	Card Spotlight
+48	Card Stack
+49	Cards
+50	Cascading dropdown
+51	Center button div
+52	Center images
+53	Center tables
+54	Center vertically
+55	Center website
+56	Centered menu link
+57	Change background color with dropdown menu
+58	Change background on scroll
+59	Changing active menu item on page scroll
+60	Character counter
+61	Chat Message
+62	Check checkbox
+63	Check if value isNumeric
+64	Checkout form
+65	Circle Menu for mobile
+66	Circles dots
+67	classList
+68	Clear input field
+69	Clearfix
+70	Click dropdowns
+71	Closable list items
+72	Close
+73	Collapsed sidebar
+74	Collapsed sidepanel
+75	Collapsible
+76	Color picker
+77	Colorful Text
+78	Column cards
+79	Coming soon page
+80	Compare
+81	Comparison table
+82	Contact Chips
+83	Contact form
+84	Contact Section
+85	Container Cover
+86	Container Scroll Animation
+87	Contenteditable border
+88	Copy text to clipboard
+89	Countdown timer
+90	Coupon
+91	Create zoom in and out an image
+92	Cursor
+93	Curtain Menu
+94	Custom checkbox
+95	Custom file upload
+96	Custom radio
+97	Custom scrollbar
+98	Custom select
+99	Cutout text
+100	Dashboard (Admin template & Backend template)
+101	Datatable
+102	Datepicker
+103	Delete modal
+104	Detect capslock
+105	Detect user Browser
+106	Device look
+107	Direction Aware Hover
+108	Disable right click
+109	Display element hover
+110	Divider
+111	Download buttons
+112	Download link
+113	Draggable html element
+114	Dropdown in sidenav
+115	Dropdown in topnav
+116	Dropmorphism
+117	Dropup
+118	Emailer
+119	Empty input validation
+120	Equal height
+121	Equal width nav links
+122	Evervault Card
+123	Example website
+124	Expandable Cards
+125	Expanding grid
+126	fadeIn
+127	fadeOut
+128	fadeToggle
+129	Fading buttons
+130	Fatnav
+131	Favicon
+132	Feature sections
+133	Fieldset and Legend
+134	Filter dropdown
+135	Filter elements
+136	Filter list
+137	Filter table
+138	Filter Transition
+139	Find hidden element
+140	Fixed Footer
+141	Fixed header
+142	Fixed menu
+143	Fixed sidebar
+144	Flexbox
+145	flickering grid
+146	Flip an image
+147	Flip box
+148	Flip card
+149	Flipbook
+150	Floating Dock
+151	Floating images left and right to wrap text
+152	Floating Navbar
+153	Focus Cards
+154	Folded Corner
+155	Following pointer
+156	Font Face
+157	Footer
+158	Form on image
+159	Form Validation
+160	Form with icons
+161	Frosted glass effect
+162	Full height element
+163	Full page background image
+164	Full page background with content
+165	Full-width Table
+166	Fullscreen navigation
+167	Fullscreen search
+168	Fullscreen video
+169	Fullscreen window
+170	Get checkbox values using checkbox name
+171	Github Globe
+172	Glare Card
+173	Glassmorphism
+174	Glowing effect
+175	Glowing Stars
+176	Glowing text
+177	Google charts
+178	Google fonts
+179	Google Gemini Effect
+180	Google maps
+181	Google search engine
+182	Google Translate
+183	Gradient Animation
+184	Gradient bg scroll
+185	Grid and Dot Backgrounds
+186	Grid layout
+187	Grid tile
+188	Header
+189	Headlines animation text effect
+190	Hero Highlight
+191	Hero image
+192	Hide
+193	Hide navbar on scroll
+194	Hide scrollbar
+195	Highlight nav on div scroll
+196	Horizontal line with words in the middle overlaying
+197	Horizontal scroll menu
+198	Hotspot
+199	Hover Border Gradient
+200	Hover dropdowns
+201	Hover sidenav buttons
+202	Hover tabs
+203	How do vertically center text
+204	How to center an image in a div
+205	How to disable the resize grabber
+206	How to remove the arrows from input type number
+207	How to vertically middle align floating elements of unknown heights
+208	Icon bar
+209	Icon buttons
+210	Iframe embed autoplay
+211	Image burst
+212	Image comparison slider
+213	Image effects
+214	Image grid
+215	Image magnifier glass
+216	Image overlay
+217	Image overlay fade
+218	Image overlay icon
+219	Image overlay slide
+220	Image overlay text
+221	Image overlay title
+222	Image overlay zoom
+223	Image text
+224	Image text blocks
+225	Image zoom
+226	Infinite moving cards
+227	Inline form
+228	Input field in navbar
+229	Input focus autowidth
+230	Labels
+231	Lamp Effect
+232	Lens
+233	Lightbox
+234	Link Preview
+235	List grid view
+236	List group
+237	List without bullets
+238	Load more
+239	Loaders
+240	Loading buttons
+241	Login form
+242	Login form in navbar
+243	Macbook scroll
+244	Magnetic effects 
+245	Mailto
+246	Markdown editor
+247	Material input
+248	Media queries
+249	Meet the team
+250	Mega Menu
+251	Menu icon hamburger
+252	Meteors
+253	Mobile app development
+254	Mobile menu
+255	Modal boxes dialog backdrop pseudo element
+256	Modal images
+257	More button in nav
+258	Moving border
+259	Multiple step form loader
+260	Navbar on image
+261	Navbar with icons
+262	Neumorphism
+263	Newsletter
+264	Next previous buttons
+265	Notes
+266	Notification button
+267	Off-canvas menu
+268	Offline detection
+269	Outline buttons
+270	Overlay effect
+271	Pagescroll Menu smooth
+272	Pagination
+273	Parallax scroll
+274	Particles
+275	Password validation
+276	Pattern lock
+277	Pill buttons
+278	Pill navigation
+279	Place image or video inside silhouette
+280	Placeholder color and vanish input
+281	Play iframe embedded youtube video on click of a button
+282	Popovers
+283	Popup chat window
+284	Popup form
+285	Popup to show youtube video inside iframe [closed]
+286	Popups
+287	Portfolio Filtering
+288	Portfolio Gallery
+289	Portrait image effect
+290	Prefer color scheme
+291	Preloader
+292	Pricing Table
+293	Product card
+294	Profile card
+295	Progress bars
+296	Pseudo before and after
+297	QR scanner 
+298	Quantity increment decrement
+299	Quotation
+300	Quote slideshow
+301	Range sliders
+302	Read more (Expand and Collapse)
+303	Redirect webpage
+304	Register Form
+305	Remove
+306	Remove Property
+307	removeClass
+308	Responsive floats
+309	Responsive form
+310	Responsive header
+311	Responsive iframes
+312	Responsive images
+313	Responsive navbar with dropdown
+314	Responsive sidebar
+315	Responsive tables
+316	Responsive text
+317	Right aligned menu links
+318	Round buttons
+319	Rounded Images
+320	Scroll Drawing
+321	Scroll indicator
+322	Scroll page horizontally with mouse wheel
+323	Scroll to top bottom
+324	Search bar
+325	Search button
+326	Search menu
+327	Section Counter
+328	Selectable
+329	Shake an image
+330	Shapes
+331	Share box social media
+332	Shooting Stars
+333	Show
+334	Show and hide div on checkbox
+335	Show/Force Scrollbar
+336	Shrink header on scroll
+337	Shrink navigation menu on scroll
+338	Side by side images
+339	Side down bar on scroll
+340	Side navigation
+341	Side-by-Side Tables
+342	Signup form
+343	Single page with smooth scrolling fixed navigation
+344	Skills bars
+345	slideDown
+346	Slideshow Carousel
+347	Slideshow gallery
+348	Slideshow with audio player
+349	slideToggle
+350	slideUp
+351	Smooth scrolling
+352	Snackbar
+353	Social Login form
+354	Social media buttons
+355	Sort list
+356	Sort table
+357	Sparkles
+358	Speed Meter
+359	Split buttons
+360	Split screen
+361	Spotlight
+362	Spotlight New
+363	Sprite
+364	Sprite spin
+365	Stacked form
+366	Star rating
+367	Sticky Element
+368	Sticky footer
+369	Sticky header
+370	Sticky Image
+371	Sticky navbar
+372	Sticky Scroll Reveal
+373	Sticky social bar
+374	Stroke text
+375	Style hr
+376	Subnavigation menu
+377	Svg
+378	SVG Mask Effect
+379	Tab Gallery
+380	Tabbed
+381	Table
+382	Tel
+383	Testimonials
+384	Text buttons
+385	Text generate effect
+386	Text hover effect
+387	Text image effect
+388	Text Reveal card
+389	Text Rotator
+390	Text Selection color
+391	Thumbnails
+392	Ticker marquee
+393	Timeline
+394	To do list
+395	Toasts
+396	Toggle
+397	Toggle darkmode
+398	Toggle like and dislike
+399	Toggle Password visibility
+400	Toggle SHOW & HIDE
+401	Toggle Switch TURN ON & OFF
+402	Toggle text
+403	ToggleClass
+404	Toggling styles on label active focus for input field
+405	Tooltips
+406	Top navigation
+407	Tracing Beam
+408	Transition on hover
+409	Transparent image text
+410	Tree view
+411	Trigger button on enter
+412	Truncate String with Ellipsis
+413	Turn off autocomplete
+414	Turn off spellcheck
+415	Typewriter effect
+416	Typical device breakpoints
+417	User rating
+418	Vertical button group
+419	Vertical line
+420	Vertical menu
+421	Video
+422	Vortex
+423	Wrap text
+424	Zebra striping a table
+425	Zig zag with layout
+426	Zoom hover
