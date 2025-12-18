@@ -424,3 +424,7 @@
 424	Zebra striping a table
 425	Zig zag with layout
 426	Zoom hover
+427 CRUD
+428 Copy to clipboard 
+429 Music Player 
+430 Quiz 
