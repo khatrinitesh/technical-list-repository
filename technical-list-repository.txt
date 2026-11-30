@@ -425,8 +425,7 @@
 425	Zig zag with layout
 426	Zoom hover
 427 CRUD
-428 Copy to clipboard 
-429 Music Player 
-430 Quiz 
-431	Dropmorphism 
-432	Skeuomorphism 
+428 Music Player 
+429 Quiz 
+430	Dropmorphism 
+431	Skeuomorphism 
